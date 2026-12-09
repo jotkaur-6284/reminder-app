@@ -1,0 +1,20 @@
+:root { --ink:#1B1B2F; --muted:#4A4A63; --accent:#4F46E5; --bg:#F6F5FB; --line:#C9C8DE; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter,Arial,sans-serif; }
+.screen { max-width:430px; min-height:100vh; margin:0 auto; padding:28px 24px 40px; display:flex; flex-direction:column; gap:18px; }
+h1 { margin:0; font-size:28px; } h2 { margin:6px 0 0; font-size:14px; color:var(--muted); }
+.panel { background:#E9E8FB; border-radius:16px; padding:16px; display:flex; flex-direction:column; gap:10px; }
+.panel p, .muted { margin:0; font-size:14px; line-height:20px; color:var(--muted); } .small { font-size:13px; }
+.field { display:flex; flex-direction:column; gap:8px; flex:1; margin-bottom:6px; } .row { display:flex; gap:12px; }
+label { font-size:14px; font-weight:600; }
+input, select, textarea { width:100%; min-height:48px; border:1px solid var(--line); border-radius:12px; background:#fff; padding:0 12px; font:inherit; font-size:16px; color:var(--ink); }
+textarea { padding:12px; resize:none; } input.accent { border-color:var(--accent); }
+.btn { min-height:52px; border:0; border-radius:14px; font:inherit; font-size:16px; font-weight:600; color:#fff; cursor:pointer; }
+.btn.primary { background:var(--accent); } .btn.dark { background:var(--ink); } .btn:disabled { opacity:.6; cursor:default; }
+.list { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px; }
+.card { background:#fff; border-radius:14px; padding:14px 16px; display:flex; justify-content:space-between; align-items:center; }
+.card-title { font-size:15px; font-weight:600; } .chip-text { font-size:12px; font-weight:600; color:var(--accent); }
+.icon-btn { width:44px; height:44px; border:0; background:transparent; color:var(--muted); font-size:22px; cursor:pointer; }
+.pill { align-self:flex-start; background:var(--accent); color:#fff; border-radius:999px; padding:8px 16px; font-size:14px; font-weight:600; }
+.back { color:var(--accent); font-weight:600; text-decoration:none; }
+.error { margin:0; color:#B3261E; font-size:14px; } .success { margin:0; padding:12px; border-radius:12px; background:#E3F4E8; color:#1E5B34; font-size:14px; }
